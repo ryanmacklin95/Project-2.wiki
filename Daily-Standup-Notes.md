@@ -2,7 +2,7 @@
 
 Jordan: Presented project, met with clients and went over business requirements.I started wireframing the page for the requirement that I have chosen.
 
-Bo: 
+Bo: Presented project, met with client and went over the business requirement. I also studied for admin exam. 
 
 Ryan: Presented project, met with clients to go over business requirements.  Focused on studying for the admin exam
 
@@ -11,4 +11,5 @@ Josh: Presented project, and met with our clients to go over business requiremen
 John: 
 
                                             ---9/17 Standup---
+Bo: Deployed all the necessary metadata for the project. Studied for the admin exam. 
 
