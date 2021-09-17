@@ -11,5 +11,8 @@ Josh: Presented project, and met with our clients to go over business requiremen
 John: 
 
                                             ---9/17 Standup---
+
 Bo: Deployed all the necessary metadata for the project. Studied for the admin exam. 
+
+Ryan: setup repository, deployed everything to my branch, studied for the admin exam
 
