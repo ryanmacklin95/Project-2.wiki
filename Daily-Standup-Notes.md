@@ -14,3 +14,5 @@ John:
 Bo: Deployed all the necessary metadata for the project. Studied for the admin exam. 
 
 Jordan: Deployed metadata to fresh org and studied for admin exam
+
+Ryan: setup repository, deployed metadata to branch and to new org, studied for admin exam
