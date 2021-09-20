@@ -1,1 +1,11 @@
                                          -- Retrospective Week 7 --
+
+Bo: worked on finishing P1 learned setting up the experience site earlier was very important to not feel rushed last minute, testing with a community user is important. Met with clients to get approval for P2 and took the admin exam. Plans to focus on P2
+
+Jordan: finished up project, worked on presentation and studied on Thursday and Friday. Took the admin on Friday, and took the weekend to decompress.  Met with the client for P2 specifications and getting the wireframe approved.
+
+Josh: Did a lot of studying, finished P1, learned a lot about how we needed to do the project so there are fewer last minute issues and plans to implement that so it doesn't happen again.
+
+John: Finished P1 and presentation, plans to better manage time in the future so there's less to do outside work, and better organize everything.  Learn to better improve communication, and have more specific cards on Kanban board for more focused ideas.
+
+Ryan: finished P1.  Plans to better manage time in work, and communicate with teammates in P2.
