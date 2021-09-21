@@ -30,3 +30,13 @@ Josh: studied for admin exam
 John: studied for admin exam
 
                                             ---9/20 Standup---
+
+Jordan: started translated clients VF page to aura component, only issue is how to get a submit button to do a function
+
+John: started planning out page for transfer, and it's style
+
+Josh: started translating page to component, still planning layout and functionality, no real roadblocks
+
+Bo: tried to work on translating the page, and did some review, didn't get much work done, but going to do more today, no real roadblocks other than figuring out how the aura component will work
+
+Ryan: started working on my page migration, close to done with the component, ready to work on the controllers and handlers, Roadblock: probably need to slow and make a harness to make sure things are working out properly
