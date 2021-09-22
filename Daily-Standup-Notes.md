@@ -39,4 +39,18 @@ Josh: started translating page to component, still planning layout and functiona
 
 Bo: tried to work on translating the page, and did some review, didn't get much work done, but going to do more today, no real roadblocks other than figuring out how the aura component will work
 
-Ryan: started working on my page migration, close to done with the component, ready to work on the controllers and handlers, Roadblock: probably need to slow and make a harness to make sure things are working out properly
+Ryan: started working on page migration, close to done with the component, ready to work on the controllers and handlers, Roadblock: probably need to slow and make a harness to make sure things are working out properly
+
+                                        ---9/21 Standup---
+
+Ryan: moved aura component to org, configured it to be able to be used in the experience site to test the view
+
+Bo: worked on component, figured out an extension issue, but now has an issue that the component doesn't recognize the apex controller.
+
+Jordan: worked on page, had an issue with field integrity error with the name on an attribute, plans to work on troubleshooting that today
+
+John: worked on project, plans to make a harness app to test
+
+Josh: finished first draft, but needs to add some functionality, studied for the admin exam
+
+
