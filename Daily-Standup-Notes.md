@@ -54,3 +54,17 @@ John: worked on project, plans to make a harness app to test
 Josh: finished first draft, but needs to add some functionality, studied for the admin exam
 
 
+                                          ---9/22 Standup---
+
+Bo: finished most of functionality except for the order, needs to insert pizza into cart 
+
+Jordan: continued working on components, no real roadblocks
+
+John: worked on components, probably going to have to have multiple components, need another for individual items
+
+Josh: worked on component, finished the navigation and controller variables
+
+Ryan: worked on component, ready to push and start debugging
+
+                                           ---9/23 Standup---
+    
