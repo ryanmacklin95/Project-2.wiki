@@ -68,3 +68,16 @@ Ryan: worked on component, ready to push and start debugging
 
                                            ---9/23 Standup---
     
+Bo: finished component, tested controller, got over 75%, pretty much done, finished styling as well
+
+Jordan: continued working on components, probably finished one tested one apex controller, got over 75%, started working on other component Roadblock: understanding how javascript controller works, and why we need it
+
+John: not finished with component yet, having trouble, going to ask for help today
+
+Josh: worked on components, got the fancy stuff done, ready to merge
+
+Ryan: Finished checkout component, began working on home page components for quick orders, messed around with site design, no real roadblocks
+
+                                           ---9/23 Standup---
+ 
+
