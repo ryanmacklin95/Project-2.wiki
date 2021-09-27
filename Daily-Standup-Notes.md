@@ -78,9 +78,10 @@ Josh: worked on components, got the fancy stuff done, ready to merge
 
 Ryan: Finished checkout component, began working on home page components for quick orders, messed around with site design, no real roadblocks
 
+
                                            ---9/24 Standup---
 
-Bo:
+Bo: finished component style, setup site, made footer component
 
 Jordan: finished aura components and test for controllers, didn't have any real roadblocks aside from vscode not wanting to work
 
@@ -89,5 +90,6 @@ John: worked on component, worked on styling Roadblock: getting it to work in SP
 Josh: worked on final functionality check for component, did some work on the style
 
 Ryan: worked on experience site style and design, did controller test
+
 
                                            ---9/25 Standup---
