@@ -88,6 +88,6 @@ John: worked on component, worked on styling Roadblock: getting it to work in SP
 
 Josh: worked on final functionality check for component, did some work on the style
 
-Ryan: 
+Ryan: worked on experience site style and design, did controller test
 
                                            ---9/25 Standup---
