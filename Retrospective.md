@@ -9,3 +9,16 @@ Josh: Did a lot of studying, finished P1, learned a lot about how we needed to d
 John: Finished P1 and presentation, plans to better manage time in the future so there's less to do outside work, and better organize everything.  Learn to better improve communication, and have more specific cards on Kanban board for more focused ideas.
 
 Ryan: finished P1.  Plans to better manage time in work, and communicate with teammates in P2.
+
+                                         -- Retrospective Week 8 --
+
+Josh: went pretty smooth, most problems were figuring out the async stuff in component functionality, felt like he got a good grasp of how SPA's work and their functionality between component hierarchy, not any other real roadblocks
+
+Jordan: 
+
+John: 
+
+Bo: 
+
+Ryan: 
+
