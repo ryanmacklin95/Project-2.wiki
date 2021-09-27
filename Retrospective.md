@@ -14,11 +14,11 @@ Ryan: finished P1.  Plans to better manage time in work, and communicate with te
 
 Josh: went pretty smooth, most problems were figuring out the async stuff in component functionality, felt like he got a good grasp of how SPA's work and their functionality between component hierarchy, not any other real roadblocks
 
-Jordan: 
+Jordan: worked on components, issue were with vscode not letting push or pull from org despite being connected
 
-John: 
+John: worked on and finished component, studied for admin cert more
 
-Bo: 
+Bo: worked on and finished aura component, decided to not add on a feature, but did since there was time, setup the experience cloud site, didn't have any issues
 
-Ryan: 
+Ryan: worked on component, didn't really have any issues aside from accessing the js objects, but solved it with help from team
 
