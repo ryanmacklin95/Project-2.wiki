@@ -92,4 +92,16 @@ Josh: worked on final functionality check for component, did some work on the st
 Ryan: worked on experience site style and design, did controller test
 
 
-                                           ---9/25 Standup---
+                                           ---9/27 Standup---
+
+John: figured out issues after mergingn and implementing everything Roadblocks: weird styling issues
+
+Bo: worked on more controller tests to make them more robust, no real roadblocks
+
+Jordan: tried getting everything pushed to github, no real roadblocks
+
+Josh: worked on some styling and finishing last minute functionality, roadblocks were styling and asynchronous code issues
+
+Ryan: helped move everything into new org
+
+                                           ---9/27 Standup---
