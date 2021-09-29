@@ -104,4 +104,16 @@ Josh: worked on some styling and finishing last minute functionality, roadblocks
 
 Ryan: helped move everything into new org
 
-                                           ---9/27 Standup---
+                                           ---9/28 Standup---
+
+John: worked on presentation, finished last minute changes
+
+Bo: worked on presentation, finished last minute changes
+
+Jordan: worked on presentation, finished last minute changes
+
+Josh: worked on presentation, finished last minute changes
+
+Ryan: worked on presentation, finished last minute changes
+
+                                           ---9/29 Standup---
